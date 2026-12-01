@@ -1,0 +1,164 @@
+{
+  "dataset": {
+    "name": "Financial PhraseBank v1.0 (Malo et al. 2014)",
+    "file": "Sentences_50Agree.txt (>=50% annotator agreement)",
+    "source_url": "https://huggingface.co/datasets/financial_phrasebank/resolve/main/data/FinancialPhraseBank-v1.0.zip",
+    "license": "CC-BY-NC-SA 3.0",
+    "n_total": 4846,
+    "label_counts": {
+      "negative": 604,
+      "neutral": 2879,
+      "positive": 1363
+    },
+    "has_timestamps": false
+  },
+  "split": {
+    "method": "stratified random 80/20",
+    "random_state": 42,
+    "n_train": 3876,
+    "n_test": 970
+  },
+  "baseline_majority_class": {
+    "accuracy": 0.5938,
+    "macro_precision": 0.1979,
+    "macro_recall": 0.3333,
+    "macro_f1": 0.2484,
+    "weighted_f1": 0.4425
+  },
+  "model_tfidf_logreg": {
+    "accuracy": 0.7485,
+    "macro_precision": 0.6956,
+    "macro_recall": 0.716,
+    "macro_f1": 0.7047,
+    "weighted_f1": 0.7498
+  },
+  "confusion_matrix_rows_true_neg_neu_pos": [
+    [
+      84,
+      26,
+      11
+    ],
+    [
+      27,
+      466,
+      83
+    ],
+    [
+      28,
+      69,
+      176
+    ]
+  ],
+  "n_errors": 244,
+  "error_rate": 0.2515,
+  "top_confusion_pairs": [
+    {
+      "true": "neutral",
+      "predicted": "positive",
+      "n": 83
+    },
+    {
+      "true": "positive",
+      "predicted": "neutral",
+      "n": 69
+    },
+    {
+      "true": "positive",
+      "predicted": "negative",
+      "n": 28
+    },
+    {
+      "true": "neutral",
+      "predicted": "negative",
+      "n": 27
+    },
+    {
+      "true": "negative",
+      "predicted": "neutral",
+      "n": 26
+    }
+  ],
+  "example_errors": [
+    {
+      "sentence": "HELSINKI ( AFX ) - Outokumpu said it has agreed to sell the Hitura nickel mine in Finland to Canadian group Belvedere Resources Ltd for 10 mln eur worth of Belvedere shares .",
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "sentence": "Neste Oil extended yesterday 's gains and put on 0.49 pct to 22.72 eur , while utility Fortum shed 1.14 pct to 20.76 eur .",
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "sentence": "After the acquisition , Basware 's preliminary pro forma net sales for 2005 amount to EUR 52.6 mn , and preliminary pro forma operating profit amounts to EUR 7.1 mn .",
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "sentence": "` For Nordea , moving into the new headquarters signifies the beginning of a new era .",
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "sentence": "Combining the two producers will create a strong EU-based fertilizer industry capable of meeting global competition , they added .",
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "sentence": "The company is also featured in the Ethibel Pioneer Investment Register and included in Innovest 's Global 100 list of the world 's most sustainable corporations .",
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "sentence": "The diesel margin has remained high .",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "The company expects its net sales in the first half of 2008 to reach the previous year 's level .",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "Paper maker Stora Enso Oyj said Friday it has been acquitted of charges that it participated in a paper price-fixing conspiracy in the United States .",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "Neither of the companies use genetically engineered soy at the moment .",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "The employer-employee talks concerned about 500 people , that is , the whole staff in Finland .",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "After non-recurring items of EUR 177mn , profit amounted to EUR 20mn .",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "sentence": "Finnish construction company YIT is reducing the number of start-ups of market-financed residential units in 2007 to about 2,300 from the previously announced 2,700 .",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "sentence": "According to Swedish authorities , traces of the very toxic osmium tetroxide have been found on the coast of Per+�meri , the Northernmost part of the Gulf of Bothnia .",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "sentence": "At this growth rate , paying off the national debt will be extremely painful .",
+      "true": "negative",
+      "predicted": "neutral"
+    }
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "2.1.4",
+    "numpy": "1.26.4"
+  }
+}
